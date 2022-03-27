@@ -65,5 +65,5 @@ typings/
 public
 
 .idea
-.vscode
 .DS_Store
+.gitignore
